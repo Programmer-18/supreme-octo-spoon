@@ -1,0 +1,15 @@
+#Open the file and read its contents
+file = open('Codingal.txt', 'r')
+print(file.read())
+file.close()
+
+#open file and read its beginning 8 characters
+file = open('Codingal.txt', 'r')
+print("\n Reading the first 8 characters of the file \n")
+print(file.read(8))
+file.close()
+
+#Open the file and append ur name and age
+file = open('Codingal.txt', 'a')
+file.write("Hi! I am penguin and I am 1 yr old.")
+file.close()
